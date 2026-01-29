@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct MovieappApp: App {
+struct MoviesApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppRootView()
         }
     }
 }

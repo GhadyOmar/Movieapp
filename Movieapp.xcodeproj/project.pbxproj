@@ -30,11 +30,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		1C5F9D3A2F2B61F1004CBC98 /* Movieapp */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Movieapp;
-			sourceTree = "<group>";
-		};
 		1C5F9D482F2B61F2004CBC98 /* MovieappTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MovieappTests;
@@ -43,6 +38,16 @@
 		1C5F9D522F2B61F2004CBC98 /* MovieappUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MovieappUITests;
+			sourceTree = "<group>";
+		};
+		1C5F9D8D2F2B6250004CBC98 /* MVVM */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MVVM;
+			sourceTree = "<group>";
+		};
+		1C5F9D982F2B6265004CBC98 /* Movieapp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Movieapp;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,7 +80,8 @@
 		1C5F9D2F2F2B61F1004CBC98 = {
 			isa = PBXGroup;
 			children = (
-				1C5F9D3A2F2B61F1004CBC98 /* Movieapp */,
+				1C5F9D982F2B6265004CBC98 /* Movieapp */,
+				1C5F9D8D2F2B6250004CBC98 /* MVVM */,
 				1C5F9D482F2B61F2004CBC98 /* MovieappTests */,
 				1C5F9D522F2B61F2004CBC98 /* MovieappUITests */,
 				1C5F9D392F2B61F1004CBC98 /* Products */,
@@ -108,7 +114,8 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				1C5F9D3A2F2B61F1004CBC98 /* Movieapp */,
+				1C5F9D8D2F2B6250004CBC98 /* MVVM */,
+				1C5F9D982F2B6265004CBC98 /* Movieapp */,
 			);
 			name = Movieapp;
 			packageProductDependencies = (
